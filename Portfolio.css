@@ -1,0 +1,137 @@
+.body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.nav{
+   background: #bbcfed;
+   text-align: right;
+   text-justify: inherit;
+   text-decoration: solid;
+   font-size:large;
+   scroll-padding-right: 20px;
+  
+}
+.nav-left{
+    text-align:left;
+    font-size:x-large;
+    font-display:block ;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+.header {
+  background: #2c3e50;
+  color: #fff;
+  font-size: 26px;
+  padding: 240px 20px;
+  text-align: center;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  background: #fcfdfd00;
+  padding: 100px;
+  border-radius: 0px;
+}
+.about{
+  flex: 1;
+  padding: 10px;
+}
+.image{
+  flex: 1;
+  margin-left: 100px;
+  padding: 0px;
+  
+}
+
+/*.skill:hover{
+  transition-delay: 0.5s;
+  opacity: 1;
+  transition: all 2s ease-in-out;
+  display: flex;
+  justify-content:center;
+  background: #d9ddde;
+  padding: 170px; 
+}*/
+
+.skill {
+  opacity: 0s;
+  transition: all 1s ease-in-out;
+  display: flex;
+  justify-content: center;
+  background: #f0f0f0;
+  padding: 50px; 
+}
+
+.skill:hover {
+  opacity: 1;
+  background: #d9ddde;
+  padding: 170px;
+}
+
+#li1{
+  
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.ul{
+  line-height: 45px;
+}
+
+.contact, .footer {
+  padding: 20px;
+  margin: 20px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.projects {
+  padding: 50px;
+  background: #abdbf65c;
+}
+
+
+.project-card {
+  border: 1px solid #f60a0a;
+  padding: 50px;
+  margin-top: 15px;
+  border-radius: 20px;
+}
+
+.resume {
+  padding: 70px;
+  background: #f4f4f4;
+  text-align: center;
+  
+}
+
+.skill:hover{
+	-webkit-animation: text-focus-in 1s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+	        animation: text-focus-in 2.5s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+
+  }
+@keyframes text-focus-in {
+    0% {
+      -webkit-filter: blur(12px);
+              filter: blur(12px);
+      opacity: 0;
+    }
+    100% {
+      -webkit-filter: blur(0px);
+              filter: blur(0px);
+      opacity: 1;
+    }
+  }
+
+.footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: #777;
+}
